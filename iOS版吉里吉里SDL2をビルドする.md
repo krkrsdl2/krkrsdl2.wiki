@@ -81,7 +81,7 @@ build-iosフォルダに「krkrsdl2.xcodeproj」が出来上がるので、こ�
    * 吉里吉里のdataフォルダをここにコピーします。krkrsdl2/dataフォルダにリンクしています。
 
 * アイコン/スプラッシュスクリーン
-   *krkrsdl2フォルダ　→　Resources → Images.xcassets　にあります。必要に応じて変更します。
+   * krkrsdl2フォルダ　→　Resources → Images.xcassets　にあります。必要に応じて変更します。
 
 「▶」ボタンを押すと実行されます。
 
