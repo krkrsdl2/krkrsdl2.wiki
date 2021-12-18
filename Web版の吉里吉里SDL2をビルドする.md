@@ -39,7 +39,7 @@ sudo apt install python3
 #pip3でmesonをインストール
 pip3 install meson
 ```
-## Emscriptenのインストール
+### Emscriptenのインストール
 
 homebrewでインストールしたemscriptenではビルドできません。
 
