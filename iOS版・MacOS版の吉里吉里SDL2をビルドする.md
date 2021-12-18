@@ -37,6 +37,7 @@ brew install sdl2 sdl2_image sdl2_ttf sdl2_mixer sdl2_gfx sdl2_net
 pip3 install meson
 ```
 
+## ソースのクローン
 GitHubからソースをクローンします。
 
 ```sh
@@ -45,7 +46,9 @@ cd krkrsdl2/
 git submodule update --init --recursive
 ```
 
-## iOSプロジェクトの作成
+クローン後「iOSビルドの作成」「MacOSビルドの作成」へと進みます。
+
+## iOSビルドの作成
 ### XCodeプロジェクトの作成
 
 mesonツールチェーンでbuild-iosフォルダを作成します。
