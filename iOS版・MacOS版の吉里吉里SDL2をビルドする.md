@@ -81,12 +81,30 @@ build-iosフォルダに「krkrsdl2.xcodeproj」が出来上がるので、こ�
    * Apple Store Connectにアップロードする場合や実機でのテストが必要な場合は、「Automatically Manage Signing」にチェックを入れます。
 
 * dataフォルダ
-   * 吉里吉里のdataフォルダをここにコピーします。krkrsdl2/dataフォルダにリンクしています。
+   * 吉里吉里のdataフォルダをここにコピーします。krkrsdl2/dataフォルダに同期しています。
 
 * アイコン/スプラッシュスクリーン
    * krkrsdl2フォルダ　→　Resources → Images.xcassets　にあります。必要に応じて変更します。
 
 「▶」ボタンを押すと実行されます。
+
+### iOS特有の特記事項について
+#### 起動時のstartup directory/fileについて
+
+アプリの開始時点で「<app name>.app/Contents/Resources/」の以下のディレクトリやファイルが検索されます。
+
+- content-data
+- data
+- data.xp3
+- data.exe
+
+なお、「krkrsdl2/data」ディレクトリは、ビルド時にアプリバンドルに自動的にコピーされます。
+
+#### コマンドライン引数について
+
+iOSには「コマンドライン引数」の概念が存在しません。
+
+コマンドライン引数の指定が必要なら「src/core/base/sdl2/SysInitImpl.cpp」の「TVPBeforeSystemInit」をハードコーディングする必要があるでしょう。
 
 ## MacOSビルドの作成
 ### ninjaを利用する場合
