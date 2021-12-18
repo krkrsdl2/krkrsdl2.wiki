@@ -149,5 +149,5 @@ build-macosフォルダ内に「krkrsdl2.xcodeproj」が作成されるので、
  
 > The Legacy Build System will be removed in a future release. You can configure the selected build system and this deprecation message in File > Project Settings.
 
-というエラーが出現した場合は、「File → Project Settings→ Build System」を「New Build System」に変えて再度実行してみてください。
+上記のエラーが出現した場合は、「File → Project Settings→ Build System」を「New Build System」に変えて再度実行してみてください。
 
