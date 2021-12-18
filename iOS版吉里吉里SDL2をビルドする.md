@@ -36,7 +36,7 @@ brew install sdl2 sdl2_image sdl2_ttf sdl2_mixer sdl2_gfx sdl2_net
 #pip3でmesonをインストール
 pip3 install meson
 ```
-## 吉里吉里SDL2のビルド
+## XCodeプロジェクトの作成
 
 GitHubからソースをクローンします。
 
@@ -60,4 +60,31 @@ cd build-ios
 cmake .. -GXcode -DCMAKE_SYSTEM_NAME=iOS -DSDL_SHARED=OFF
 ```
 
-「krkrsdl2.xcodeproj」が出来上がるので、これをダブルクリックしてXcodeで開きます。
+build-iosフォルダに「krkrsdl2.xcodeproj」が出来上がるので、これをダブルクリックしてXcodeで開きます。
+
+## XCode上の操作
+
+以下、必要な修正です。Xcode 13.1を前提とします。
+
+なお、Apple Developer Program登録手続きやXcodeの使い方についてはここでは省略します。
+
+* target → krkrsdl2 → General 
+   * Display Name：これはアプリ名となります。
+   * Bundle Identifer：Apple Store Connectにアップロードする場合は、一意のものとすること。
+      * 所有するドメインを逆に並べた形（例:test.bar.foo）にするのが慣例です。
+   * Version　例えば「0.0.1」など。
+   * Build 例えば「1」など。Apple Store Connectにアップロードする場合は、インクリメントが必要です。
+* target → krkrsdl2 → Signing & Capabilities
+   * Apple Store Connectにアップロードする場合や実機でのテストが必要な場合は、Automatically Manage Signingにチェックを入れます。
+
+* dataフォルダ
+   * 吉里吉里のdataフォルダをここにコピーします。krkrsdl2/dataフォルダにリンクしています。
+
+* アイコン/スプラッシュスクリーン
+   *krkrsdl2フォルダ　→　Resources → Images.xcassets　にあります。必要に応じて変更します。
+
+「▶」ボタンを押すと実行されます。
+
+> The Legacy Build System will be removed in a future release. You can configure the selected build system and this deprecation message in File > Project Settings.
+
+というエラーが出現した場合は、「File → Project Settings→ Build System」を「New Build System」に変えて再度実行してみてください。
