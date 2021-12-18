@@ -75,7 +75,7 @@ build-iosフォルダに「krkrsdl2.xcodeproj」が出来上がるので、こ�
    * Version　例えば「0.0.1」など。
    * Build 例えば「1」など。Apple Store Connectにアップロードする場合は、インクリメントが必要です。
 * target → krkrsdl2 → Signing & Capabilities
-   * Apple Store Connectにアップロードする場合や実機でのテストが必要な場合は、Automatically Manage Signingにチェックを入れます。
+   * Apple Store Connectにアップロードする場合や実機でのテストが必要な場合は、「Automatically Manage Signing」にチェックを入れます。
 
 * dataフォルダ
    * 吉里吉里のdataフォルダをここにコピーします。krkrsdl2/dataフォルダにリンクしています。
