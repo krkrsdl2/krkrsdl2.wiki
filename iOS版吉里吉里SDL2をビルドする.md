@@ -45,7 +45,7 @@ git clone https://github.com/uyjulian/krkrsdl2.git
 cd krkrsdl2/
 git submodule update --init --recursive
 ```
-mesonツールチェーンでbuild-iOSフォルダを作成します。
+mesonツールチェーンでbuild-iosフォルダを作成します。
 
 (二回目以降のビルドでbuild-iosフォルダが残っている場合は--wipeオプションを付けるか、build-iosフォルダを削除してから行います)
 
