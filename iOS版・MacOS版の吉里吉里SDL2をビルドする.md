@@ -98,7 +98,7 @@ build-iosフォルダに「krkrsdl2.xcodeproj」が出来上がるので、こ�
 - data.xp3
 - data.exe
 
-なお、「krkrsdl2/data」ディレクトリは、ビルド時にアプリバンドルに自動的にコピーされます。
+なお、「krkrsdl2/data」ディレクトリは自動的にコピーされます。
 
 #### コマンドライン引数について
 
