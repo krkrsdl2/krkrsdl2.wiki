@@ -88,12 +88,6 @@ build-iosフォルダに「krkrsdl2.xcodeproj」が出来上がるので、こ�
 
 「▶」ボタンを押すと実行されます。
 
-### 困ったときは
-
-> The Legacy Build System will be removed in a future release. You can configure the selected build system and this deprecation message in File > Project Settings.
-
-というエラーが出現した場合は、「File → Project Settings→ Build System」を「New Build System」に変えて再度実行してみてください。
-
 ## MacOSビルドの作成
 ### ninjaを利用する場合
 mesonツールチェーンでbuild-macosフォルダを作成します。
@@ -148,4 +142,12 @@ cmake .. -G Xcode -DSDL_SHARED=OFF
 ```
 
 build-macosフォルダ内に「krkrsdl2.xcodeproj」が作成されるので、ダブルクリックしてXcodeで開きます。
+
+## 困ったときは
+
+### The Legacy Build System will be removed in a future release ~というエラーが出現した場合
+ 
+> The Legacy Build System will be removed in a future release. You can configure the selected build system and this deprecation message in File > Project Settings.
+
+というエラーが出現した場合は、「File → Project Settings→ Build System」を「New Build System」に変えて再度実行してみてください。
 
