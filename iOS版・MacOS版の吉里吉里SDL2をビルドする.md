@@ -88,7 +88,7 @@ build-iosフォルダに「krkrsdl2.xcodeproj」が出来上がるので、こ�
 
 「▶」ボタンを押すと実行されます。
 
-### iOS特有の特記事項について
+### iOS版特有の特記事項について
 #### 起動時のstartup directory/fileについて
 
 アプリの開始時点で「<app name>.app/Contents/Resources/」の以下のディレクトリやファイルが検索されます。
