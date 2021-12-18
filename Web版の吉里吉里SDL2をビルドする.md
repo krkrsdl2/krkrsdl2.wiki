@@ -98,6 +98,6 @@ build-jsフォルダに以下のファイルができていることを確認し
 ```sh
 python3 -m http.server 8000
 ```
-として「localhost:8000」を開いてください。
+として「localhost:8000」をブラウザで開いてください。
 
 
