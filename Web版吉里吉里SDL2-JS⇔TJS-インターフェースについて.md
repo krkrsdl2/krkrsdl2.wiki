@@ -108,7 +108,7 @@ KirikiriEmscriptenInterface.evalStorageJS('file://./data.xp3>in_storage_data.js'
 JavaScriptはデストラクタをサポートしていません。<br>
 TJSからJavaScriptにオブジェクトを渡すとメモリリークが発生するため、オブジェクトの受け渡しはできるだけ少なくすることをお勧めします。
 
-JavaScriptからTJSへオブジェクトを渡すと、通常どおり適切に参照カウンタが動作し、メモリを回収します。
+JavaScriptからTJSへオブジェクトを渡す場合は、適切に参照カウンタが動作し、メモリは回収されます。
 
 ## TJS->JS wrapped object support
 
