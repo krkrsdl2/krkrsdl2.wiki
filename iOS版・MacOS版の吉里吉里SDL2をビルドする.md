@@ -63,7 +63,7 @@ cmakeによりxcodeプロジェクトを作成します。
 
 ```sh
 cd build-ios
-cmake .. -GXcode -DCMAKE_SYSTEM_NAME=iOS -DSDL_SHARED=OFF
+cmake .. -GXcode -DCMAKE_SYSTEM_NAME=iOS
 ```
 
 build-iosフォルダに「krkrsdl2.xcodeproj」が出来上がるので、これをダブルクリックしてXcodeで開きます。
