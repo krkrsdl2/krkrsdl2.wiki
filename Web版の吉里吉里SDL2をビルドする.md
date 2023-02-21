@@ -49,8 +49,8 @@ githubから3.1.24を取ってきてください。
 ```sh
 git clone https://github.com/emscripten-core/emsdk.git
 cd emsdk
-emsdk install 3.1.24 #もしくは./emsdk install 3.1.24
-emsdk activate 3.1.24
+./emsdk install 3.1.24
+./emsdk activate 3.1.24
 source emsdk_env.sh
 ```
 
