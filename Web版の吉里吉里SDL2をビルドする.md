@@ -32,6 +32,7 @@ Ubuntu
 sudo apt install git
 #python3(pip3の導入のため)
 sudo apt install python3
+sudo apt install python3-pip
 ```
 
 共通
