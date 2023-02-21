@@ -43,13 +43,13 @@ pip3 install meson
 
 homebrewでインストールしたemscriptenではビルドできません。
 
-githubから2.0.9を取ってきてください。
+githubから3.1.24を取ってきてください。
 
 ```sh
 git clone https://github.com/emscripten-core/emsdk.git
 cd emsdk
-emsdk install 2.0.9
-emsdk activate 2.0.9
+emsdk install 3.1.24
+emsdk activate 3.1.24
 source emsdk_env.sh
 ```
 
